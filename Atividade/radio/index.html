@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Beats</title>
+    <link rel="icon" href="imagem/alien2.ico" type="icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bem vindo à rádio Pixel Beats</h1>
+
+    <!-- Rádio ao vivo (YouTube) -->
+    <details id="youtube-detail">
+        <summary>Acesse nossa rádio ao vivo</summary>
+        <br>
+        <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/x-JC7sJJUW8"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </details>
+    <br>
+
+    <!-- Playlist -->
+    <details>
+        <summary>Clique aqui para acessar a nossa playlist</summary>
+        <br>
+
+        <details>
+            <summary>Eletrônica</summary>
+            <p>Daft Punk - Get Lucky</p>
+            <audio id="musica1" src="musicas/eletrônica/Daft Punk - Get Lucky (Official Audio) ft. Pharrell Williams, Nile Rodgers.mp3"></audio>
+            <button onclick="tocar('musica1')">Ouvir Música</button>
+            <button onclick="pausar('musica1')">Pausar Música</button>
+            
+            <p>Hear Me Now</p>
+            <audio id="musica2" src="musicas/eletrônica/Alok, Bruno Martini feat. Zeeba - Hear Me Now.mp3"></audio>
+            <button onclick="tocar('musica2')">Ouvir Música</button>
+            <button onclick="pausar('musica2')">Pausar Música</button>
+
+            <p>Savoir Adore - Dreamers</p>
+            <audio id="musica3" src="musicas/eletrônica/Savoir Adore - _Dreamers_.mp3"></audio>
+            <button onclick="tocar('musica3')">Ouvir Música</button>
+            <button onclick="pausar('musica3')">Pausar Música</button>
+            
+            <p>Waiting For Love</p>
+            <audio id="musica4" src="musicas/eletrônica/Avicii - Waiting For Love.mp3"></audio>
+            <button onclick="tocar('musica4')">Ouvir Música</button>
+            <button onclick="pausar('musica4')">Pausar Música</button>
+        </details>
+        <br>
+
+        <details>
+            <summary>Rock</summary>
+            <p>Can't Stop</p>
+            <audio id="musica5" src="musicas/rock/Red Hot Chili Peppers - Can't Stop.mp3"></audio>
+            <button onclick="tocar('musica5')">Ouvir Música</button>
+            <button onclick="pausar('musica5')">Pausar Música</button>
+
+            <p>Dream on</p>
+            <audio id="musica6" src="musicas/rock/Aerosmith - Dream On.mp3"></audio>
+            <button onclick="tocar('musica6')">Ouvir Música</button>
+            <button onclick="pausar('musica6')">Pausar Música</button>
+
+            <p>So Far Away</p>
+            <audio id="musica7" src="musicas/rock/Avenged Sevenfold - So Far Away.mp3"></audio>
+            <button onclick="tocar('musica7')">Ouvir Música</button>
+            <button onclick="pausar('musica7')">Pausar Música</button>
+
+            <p>Sweet Child O' Mine</p>
+            <audio id="musica8" src="musicas/rock/Guns N' Roses - Sweet Child O' Mine.mp3"></audio>
+            <button onclick="tocar('musica8')">Ouvir Música</button>
+            <button onclick="pausar('musica8')">Pausar Música</button>
+        </details>
+    </details>
+
+    <script src="script.js"></script>
+</body>
+</html>

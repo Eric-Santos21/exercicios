@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel de Imagens da Aurora Boreal</title>
+    <link rel="icon" href="imagens/alien2.ico" type="icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Carrossel de imagens da aurora boreal</h1>
+
+    <div class="carrossel-container">
+        <div class="carrossel-track">
+            <div id="slide1" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/auroraboreal1/auroraboreal-600.jpg">
+                    <source media="(max-width:750px)" srcset="imagens/auroraboreal1/auroraboreal-750.jpg">
+                    <img src="imagens/auroraboreal1/auroraboreal-1050.jpg" alt="Aurora Boreal 1">
+                </picture>
+            </div>
+            <div id="slide2" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/auroraboreal2/auroraboreal2-600.jpg">
+                    <source media="(max-width:750px)" srcset="imagens/auroraboreal2/auroraboreal2-750.jpg">
+                    <img src="imagens/auroraboreal2/auroraboreal2-1050.jpg" alt="Aurora Boreal 2">
+                </picture>
+            </div>
+            <div id="slide3" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/auroraboreal3/auroraboreal3-600.jpg">
+                    <source media="(max-width:750px)" srcset="imagens/auroraboreal3/auroraboreal3-750.jpg">
+                    <img src="imagens/auroraboreal3/auroraboreal3-1050.jpg" alt="Aurora Boreal 3">
+                </picture>
+            </div>
+            <div id="slide4" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/auroraboreal4/auroraboreal-600.jpg">
+                    <source media="(max-width:750px)" srcset="imagens/auroraboreal4/auroraboreal-750.jpg">
+                    <img src="imagens/auroraboreal4/auroraboreal-1050.jpg" alt="Aurora Boreal 4">
+                </picture>
+            </div>
+            <div id="slide5" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/auroraboreal5/auroraboreal-600.jpg">
+                    <source media="(max-width:750px)" srcset="imagens/auroraboreal5/auroraboreal-750.jpg">
+                    <img src="imagens/auroraboreal5/auroraboreal-1050.jpg" alt="Aurora Boreal 5">
+                </picture>
+            </div>
+        </div>
+        
+        <button id="prevButton" class="carrossel-button prev">
+            <img src="imagens/voltar.png" alt="Anterior">
+        </button>
+        <button id="nextButton" class="carrossel-button next">
+            <img src="imagens/ir.png" alt="Próxima">
+        </button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

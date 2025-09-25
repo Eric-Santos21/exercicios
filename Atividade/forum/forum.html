@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórum Simulado</title>
+    <link rel="icon" href="alien2.ico" type="icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Fórum de Discussão</h1>
+
+    <details>
+        <summary>Login</summary>
+        <br>
+        <form id="form-login">
+            Usuário: <input type="text" name="usuario"><br><br>
+            Senha: <input type="password" name="senha"><br><br>
+            <input type="submit" value="Entrar">
+        </form>
+    </details>
+    <br>
+    <details id="comentarios">
+        <summary>Comentários</summary>
+        <div class="comentarios-container">
+            <p><strong>Fulano:</strong> Olá pessoal, bem-vindos ao fórum!</p>
+            <p><strong>Sicrano:</strong> Muito legal este espaço para trocar ideias.</p>
+            <p><strong>Beutrano:</strong> Estou animado para participar das discussões.</p>
+        </div>
+
+        <h3>Adicionar comentário</h3>
+        <form id="form-comentarios">
+            Nome: <input type="text" name="nome"><br><br>
+            Comentário:
+            <br>
+            <br>
+            <textarea name="comentario" rows="4" cols="50"></textarea><br><br>
+            <input type="submit" value="Comentar">
+        </form>
+    </details>
+    
+    <script src="script.js"></script>
+</body>
+</html>
